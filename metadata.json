@@ -1,0 +1,6 @@
+{
+  "name": "CaptionFlow",
+  "description": "Free online AI video caption generator and subtitle editor with 100% private browser-based Whisper transcription, 15 animated caption styles, and local video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

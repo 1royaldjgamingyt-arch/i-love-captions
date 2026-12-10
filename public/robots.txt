@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /*?preset=
+Disallow: /*?ratio=
+Disallow: /*?project=
+Disallow: /*?new=
+Disallow: /api/
+
+Sitemap: https://captionflow.app/sitemap.xml

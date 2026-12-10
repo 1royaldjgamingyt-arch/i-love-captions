@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 48" fill="none" role="img" aria-label="I Love Captions">
+  <defs>
+    <linearGradient id="ilcHeartCompactLight" x1="2" y1="3" x2="22" y2="21" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF3B9A"/>
+      <stop offset="48%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ilcShineCompactLight" x1="5" y1="4" x2="14" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="8" y="34.5" fill="#0F172A" font-family="'Plus Jakarta Sans', 'Noto Sans Display', 'Liberation Sans', system-ui, -apple-system, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.03em">I</text>
+  <g transform="translate(24, 7.5) scale(1.38)">
+    <path d="M12 21.15C11.6 21.15 11.22 21.0 10.92 20.75C5.9 16.52 2.25 13.38 2.25 9.05C2.25 5.75 4.82 3.25 8.05 3.25C9.85 3.25 11.42 4.1 12 5.42C12.58 4.1 14.15 3.25 15.95 3.25C19.18 3.25 21.75 5.75 21.75 9.05C21.75 13.38 18.1 16.52 13.08 20.75C12.78 21.0 12.4 21.15 12 21.15Z" fill="url(#ilcHeartCompactLight)"/>
+    <path d="M8.05 4.45C5.55 4.45 3.55 6.42 3.55 8.95C3.55 10.22 4.02 11.35 4.78 12.38C4.74 10.0 5.98 7.38 8.92 6.32C9.85 5.98 10.72 6.08 11.38 6.52C10.78 5.25 9.48 4.45 8.05 4.45Z" fill="url(#ilcShineCompactLight)"/>
+  </g>
+  <text x="65" y="34.5" fill="#0F172A" font-family="'Plus Jakarta Sans', 'Noto Sans Display', 'Liberation Sans', system-ui, -apple-system, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.03em">C</text>
+</svg>
